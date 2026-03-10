@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  span {
+    @apply block !important;
+  }
+  input,
+  textarea,
+  select {
+    @apply focus:outline-none;
+  }
+  section {
+    @apply my-32;
+  }
+}
+
+/* Homepage single-page layout overrides */
+.homepage-layout section {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.homepage-layout span {
+  display: inline !important;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+@layer components {
+  .swiper {
+    @apply px-4 sm:px-24 md:px-36 lg:px-64 xl:px-72 pb-24 !important;
+  }
+  .swiper-pagination {
+    @apply flex flex-row justify-center !important;
+  }
+  .swiper-pagination-bullet {
+    @apply bg-white bg-opacity-20 w-4 h-4 !important;
+  }
+  .swiper-pagination-bullet-active {
+    @apply bg-white !important;
+  }
+  .swiper-slide-active {
+    @apply border-2 border-primary mt-0 !important;
+  }
+}
