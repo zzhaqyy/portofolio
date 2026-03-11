@@ -219,7 +219,7 @@ const Home = () => {
                   <span className="text-muted hover:text-white transition-colors">LinkedIn</span>
                 </a>
                 
-                <a href="https://github.com/zhaqywilson" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 rounded-full bg-cardDark border border-borderLight hover:border-badge/30 transition-colors text-sm">
+                <a href="https://github.com/zzhaqyy" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 rounded-full bg-cardDark border border-borderLight hover:border-badge/30 transition-colors text-sm">
                   <FiGithub className="text-badge" />
                   <span className="text-muted hover:text-white transition-colors">GitHub</span>
                 </a>
